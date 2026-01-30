@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandma's Oven | Authentic Cookies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🍪 Grandma's Oven</div>
+        <ul>
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('menu')">Our Cookies</a></li>
+            <li><a href="#" onclick="showPage('contact')">Order Now</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="page">
+        <div class="hero">
+            <h1>Handmade with Love</h1>
+            <p>Every cookie tells a story. Baked fresh in small batches.</p>
+            <button class="cta-btn" onclick="showPage('menu')">View Menu</button>
+        </div>
+    </section>
+
+    <section id="menu" class="page" style="display:none;">
+        <h2>Our Secret Recipes</h2>
+        <div class="cookie-grid">
+            <div class="cookie-card">
+                <h3>Choco-Chunk</h3>
+                <p>$3.00</p>
+                <button onclick="addToCart('Choco-Chunk')">Add to Basket</button>
+            </div>
+            <div class="cookie-card">
+                <h3>Oatmeal Raisin</h3>
+                <p>$2.50</p>
+                <button onclick="addToCart('Oatmeal Raisin')">Add to Basket</button>
+            </div>
+        </div>
+        <p>Items in Basket: <span id="cart-count">0</span></p>
+    </section>
+
+    <section id="contact" class="page" style="display:none;">
+        <h2>Send Grandma a Message</h2>
+        <form id="contactForm">
+            <input type="text" id="userName" placeholder="Your Name" required>
+            <textarea id="message" placeholder="Which cookies do you want?"></textarea>
+            <button type="submit">Send Order</button>
+        </form>
+        <p id="formFeedback"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

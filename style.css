@@ -1,0 +1,48 @@
+/* Layout Basics */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #fffaf0;
+    color: #4a2c2a;
+}
+
+nav {
+    background-color: #8b4513;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 5%;
+    align-items: center;
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+
+/* The Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=400');
+    background-size: cover;
+}
+
+/* Grid for Products */
+.cookie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.cookie-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.page { padding: 50px 10%; animation: fadeIn 0.5s; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
